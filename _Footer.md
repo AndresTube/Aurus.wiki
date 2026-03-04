@@ -7,7 +7,7 @@
 <p align="center">
   <a href="Index">🏠 Home</a> • 
   <a href="Getting-Started">📚 Docs</a> • 
-  <a href="https://github.com/tu-usuario/aurus">💻 Source</a>
+  <a href="https://github.com/andrestube/aurus">💻 Source</a>
 </p>
 
 <p align="center">
