@@ -4,7 +4,7 @@
 
 ## Pages
 
-- [Getting Started](./getting-started.md)
+- [Getting Started](https://github.com/AndresTube/Aurus/wiki/Getting-Started)
 - [Menu Configuration](./menu-configuration.md)
 - [Component Types](./component-types.md)
 - [Actions](./actions.md)
