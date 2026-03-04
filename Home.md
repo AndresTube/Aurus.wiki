@@ -4,13 +4,13 @@
 
 ## Pages
 
-- [Getting Started](https://github.com/AndresTube/Aurus/wiki/Getting-Started)
-- [Menu Configuration](https://github.com/AndresTube/Aurus/wiki/Menu-Configuration)
-- [Component Types](./component-types.md)
-- [Actions](./actions.md)
-- [Animations](./animations.md)
-- [Placeholders](./placeholders.md)
-- [Commands & Permissions](./commands.md)
+- [Getting Started](Getting-Started)
+- [Menu Configuration](Menu-Configuration)
+- [Component Types](Component-Types)
+- [Actions](Actions)
+- [Animations](Animations)
+- [Placeholders](Placeholders)
+- [Commands & Permissions](Commands)
 
 ---
 
