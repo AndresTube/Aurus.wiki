@@ -11,5 +11,5 @@
 </p>
 
 <p align="center">
-  <small>Current Version: 1.0.0-BETA</small>
+  <small>Current Version: 1.1.0-BETA</small>
 </p>
