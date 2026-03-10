@@ -1,16 +1,16 @@
 # Aurus Documentation
 
-> A 3D holographic menu system for Minecraft servers (1.20.1+)
+> A packet-based 3D menu system for Paper servers (1.20.1+)
 
 ## Pages
 
-- [Getting Started](Getting-Started)
-- [Menu Configuration](Menu-Configuration)
-- [Component Types](Component-Types)
-- [Actions](Actions)
-- [Animations](Animations)
-- [Placeholders](Placeholders)
-- [Commands & Permissions](Commands)
+- [Getting Started](./Getting-Started)
+- [Menu Configuration](./Menu-Configuration)
+- [Component Types](./Component-Types)
+- [Actions](./Actions)
+- [Animations](./Animations)
+- [Placeholders](./Placeholders)
+- [Commands & Permissions](./Commands)
 
 ---
 

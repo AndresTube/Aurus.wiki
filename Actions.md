@@ -9,10 +9,10 @@ Actions are strings inside a button's `actions` list. They run top-to-bottom whe
 | `[close]` | `[close]` | Closes the menu |
 | `[player] <cmd>` | `[player] spawn` | Runs a command as the player |
 | `[console] <cmd>` | `[console] give %player% diamond 1` | Runs a command from console |
-| `[message] <text>` | `[message] <green>Hello!` | Sends a message to the player |
-| `[broadcast] <text>` | `[broadcast] <gold>%player% joined!` | Broadcasts to all players |
+| `[message] <text>` | `[message] <green>Hello!` | Sends a MiniMessage-formatted message to the player |
+| `[broadcast] <text>` | `[broadcast] <gold>%player% joined!` | Broadcasts a MiniMessage-formatted message to all players |
 | `[openmenu] <id>` | `[openmenu] user_profile` | Closes current menu and opens another |
-| `[sound] <sound>, <vol>, <pitch>` | `[sound] ENTITY_PLAYER_LEVELUP, 1.0, 1.2` | Plays a sound to the player |
+| `[sound] <key>, <vol>, <pitch>` | `[sound] entity.player.levelup, 1.0, 1.2` | Plays a sound to the player. Volume and pitch are optional (default 1.0) |
 
 ## Example
 
@@ -26,7 +26,7 @@ my_button:
   actions:
     - "[close]"
     - "[player] spawn"
-    - "[sound] ENTITY_PLAYER_LEVELUP, 1.0, 1.0"
+    - "[sound] entity.player.levelup, 1.0, 1.0"
     - "[message] <green>Teleported!"
 ```
 
@@ -34,4 +34,9 @@ my_button:
 
 - `%player%` is always replaced with the player's name in any action string.
 - All other PlaceholderAPI placeholders are also parsed in action strings.
-- `[openmenu]` closes the current menu before opening the new one (duh).
+- `[openmenu]` closes the current menu before opening the new one (2-tick delay).
+- Sound keys use Minecraft namespaced format (e.g. `entity.player.levelup`). The `minecraft:` prefix is added automatically if omitted.
+
+---
+
+[Home](./Home) | [Getting Started](./Getting-Started) | [Menu Configuration](./Menu-Configuration) | [Component Types](./Component-Types) | **Actions** | [Animations](./Animations) | [Placeholders](./Placeholders) | [Commands](./Commands)
