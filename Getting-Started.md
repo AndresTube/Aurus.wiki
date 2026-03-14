@@ -12,7 +12,7 @@
 ## Installation
 
 1. Install **PacketEvents 2.x** as a separate plugin on your Paper server.
-2. Drop `Aurus-1.1.1-BETA.jar` into your `plugins/` folder.
+2. Drop `Aurus-1.1.3-BETA.jar` into your `plugins/` folder.
 3. Start the server — default menus are created in `plugins/Aurus/menus/`.
 4. Open a menu in-game:
 
@@ -39,12 +39,6 @@ plugins/
 
 - **PacketEvents 2.x** — required. Must be installed as a separate plugin. Used for packet-based entity rendering and interaction handling.
 - **PlaceholderAPI** — optional. Enables `%placeholder%` support in text fields and actions, and exposes `%aurus_variable_<name>%` for INPUT variables.
-
-## Migrating from v1.0.0-BETA
-
-- **Paper is now required** — Aurus no longer works on plain Spigot.
-- **PacketEvents** must be installed as a separate plugin — it is no longer shaded into the jar.
-- **ENTITY/PLAYER rotation** — if you used `rotation.y` for yaw, move it to `rotation.x`. See [Component Types](./Component-Types) for the new rotation keys.
 
 ---
 

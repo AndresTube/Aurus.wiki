@@ -10,6 +10,11 @@ my_menu:
   update-in-ticks: 20
   update-placeholders: true
   location: "world,100,64,200,0,0"
+  on-open:
+    - "[sound] entity.player.levelup, 1.0, 1.5"
+    - "[message] <green>Welcome!"
+  on-close:
+    - "[message] <red>Goodbye!"
   components:
     ...
 ```
@@ -20,6 +25,8 @@ my_menu:
 | `update-in-ticks` | int | `20` | Ticks between placeholder text refreshes |
 | `update-placeholders` | boolean | `true` | Whether placeholder text should refresh after initial render. Set to `false` to disable all placeholder updates |
 | `location` | string | *(none)* | Optional. Teleports the player to a fixed location before opening the menu. Format: `world,x,y,z,yaw,pitch` |
+| `on-open` | string list | `[]` | List of [actions](./Actions) to run when the menu finishes opening |
+| `on-close` | string list | `[]` | List of [actions](./Actions) to run when the menu closes |
 
 ## Component Keys (shared by all types)
 

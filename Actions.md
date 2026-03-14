@@ -1,6 +1,6 @@
 # Actions
 
-Actions are strings inside a button's `actions` list. They run top-to-bottom when a button is clicked.
+Actions are strings that run top-to-bottom. They can be used inside a button's `actions` list, and in the menu-level `on-open` and `on-close` lists.
 
 ## Available Actions
 
@@ -34,8 +34,7 @@ my_button:
 
 - `%player%` is always replaced with the player's name in any action string.
 - All other PlaceholderAPI placeholders are also parsed in action strings.
-- `[openmenu]` closes the current menu before opening the new one (2-tick delay).
-- Sound keys use Minecraft namespaced format (e.g. `entity.player.levelup`). The `minecraft:` prefix is added automatically if omitted.
+- `[openmenu]` closes the current menu before opening the new one (duh).
 
 ---
 
