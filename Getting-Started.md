@@ -12,7 +12,7 @@
 ## Installation
 
 1. Install **PacketEvents 2.x** as a separate plugin on your Paper server.
-2. Drop `Aurus-1.1.3-BETA.jar` into your `plugins/` folder.
+2. Drop `Aurus-1.1.4-BETA.jar` into your `plugins/` folder.
 3. Start the server — default menus are created in `plugins/Aurus/menus/`.
 4. Open a menu in-game:
 
